@@ -7,9 +7,9 @@
 - fetch
 - fetchJSON
 
-可以支持所有的 ES5 的语法：[http://kangax.github.io/compat-table/es5/](http://kangax.github.io/compat-table/es5/)
+MIP2 可以用所有的 ES5 的语法：[http://kangax.github.io/compat-table/es5/](http://kangax.github.io/compat-table/es5/)
 
-[http://kangax.github.io/compat-table/es6/](http://kangax.github.io/compat-table/es6/)
+关于 ES2015+，可以查看 [http://kangax.github.io/compat-table/es6/](http://kangax.github.io/compat-table/es6/)
 
 - 首先：`babel6 + core-js` 如果都不支持的特性，在 MIP2 开发中不允许出现
 - 由于 MIP2 构建没有引入 `core-js`，所以就算在[表格](http://kangax.github.io/compat-table/es6/)中列出的 `babel6 + core-js` 能支持的特性，在 MIP2 中也不一定能用。
