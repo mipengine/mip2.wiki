@@ -31,3 +31,4 @@
 2. 通知其他同学进行 Final Review 和检查
 3. 将 dev 合到 master，根据当前版本打一个 tag
 4. 在 Hi 群通知上线
+5. 开发者在上线完成之后，将对应 ISSUE 移到已上线，并且关闭 ISSUE
