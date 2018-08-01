@@ -1,6 +1,6 @@
 需要提前明确的事情
 
-1. MIP2 核心每周上线时间固定为每周四下午 16 点，_修复线上问题除外，需走邮件审批，抄送fe负责人（taoqingqian，pengxing） QA（yuyutong）、经理（qa经理lvlingfei，fe经理wangjunjie）和组内邮件组（psqa-sebdp，mip-fe）_
+1. MIP2 核心每周上线时间固定为每周二下午16点、每周四下午 16 点，_修复线上问题除外，需走邮件审批，抄送fe负责人（taoqingqian，pengxing） QA（yuyutong）、经理（qa经理lvlingfei，fe经理wangjunjie）和组内邮件组（psqa-sebdp，mip-fe）_
 2. 每周安排值周的同学，值周的同学负责上线和 review 工作
 3. 重点项目需要安排评审
 
@@ -16,7 +16,7 @@
 
 ### 提测
 
-**提测时间为每周三上午 12:00 前**
+**提测时间为每周一上午 12:00 前、每周三上午 12:00 前**
 
 1. 发起 PR 到 dev 分支
 2. 本地自测 sf、mip 和极速服务，填写自测 checklist 等内容
