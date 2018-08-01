@@ -1,6 +1,6 @@
 需要提前明确的事情
 
-1. MIP2 核心每周上线时间固定为每周二下午16点、每周四下午 16 点，_修复线上问题除外，需走邮件审批，抄送fe负责人（taoqingqian，pengxing） QA（yuyutong）、经理（qa经理lvlingfei，fe经理wangjunjie）和组内邮件组（psqa-sebdp，mip-fe）_
+1. MIP2 核心每周上线时间固定为每周二下午16点、每周四下午 16 点，_修复线上问题除外，需走邮件审批，抄送fe负责人、QA负责人、QA经理、fe经理和组内邮件组_
 2. 每周安排值周的同学，值周的同学负责上线和 review 工作
 3. 重点项目需要安排评审
 
@@ -10,7 +10,7 @@
 
 1. 每个开发需求都需要有对应的 ISSUE
 2. 在 Projects 栏中将对应的 ISSUE 拖到对应的阶段中
-3. 通知 QA(yuyutong)，当前 ISSUE 计划什么时候上线
+3. 通知 QA，当前 ISSUE 计划什么时候上线
 3. 值周的同学负责将 dev 分支更新到 master 最新代码
 4. 从 `dev` 分支拉取自己对应 ISSUE 的分支，如 `dev-101-title`
 
