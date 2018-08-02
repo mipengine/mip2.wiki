@@ -12,7 +12,7 @@
 2. 在 Projects 栏中将对应的 ISSUE 拖到对应的阶段中
 3. 通知 QA，当前 ISSUE 计划什么时候上线
 3. 值周的同学负责将 dev 分支更新到 master 最新代码
-4. 从 `dev` 分支拉取自己对应 ISSUE 的分支，如 `dev-101-title`
+4. 从 `dev` 分支拉取自己对应 ISSUE 的分支，如 `dev-101-title` 或者 `bugfix-101-title`
 
 ### 提测
 
